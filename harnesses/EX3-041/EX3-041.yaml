@@ -17,7 +17,7 @@ cables:
     wirecount: 4
     notes: All wires separated.
     show_wirecount: false
-    length: 100000 mm
+    length: 132 mm
     color_code: DIN
 
 connections:

@@ -28,7 +28,7 @@
 <polygon fill="none" stroke="black" points="304.75,-89 304.75,-112.75 555.25,-112.75 555.25,-89 304.75,-89"/>
 <text xml:space="preserve" text-anchor="start" x="394.75" y="-96" font-family="arial" font-size="14.00">Coax Cable</text>
 <polygon fill="none" stroke="black" points="304.75,-65.25 304.75,-89 555.25,-89 555.25,-65.25 304.75,-65.25"/>
-<text xml:space="preserve" text-anchor="start" x="388" y="-72.25" font-family="arial" font-size="14.00">100000.0 mm</text>
+<text xml:space="preserve" text-anchor="start" x="403" y="-72.25" font-family="arial" font-size="14.00">90.0 mm</text>
 <text xml:space="preserve" text-anchor="start" x="354.38" y="-50.5" font-family="arial" font-size="14.00"> </text>
 <text xml:space="preserve" text-anchor="start" x="306.75" y="-30.75" font-family="arial" font-size="14.00">Patch Antenna:1</text>
 <text xml:space="preserve" text-anchor="start" x="409.75" y="-30.75" font-family="arial" font-size="14.00"> &#160;&#160;&#160;&#160;1:WH &#160;&#160;&#160;</text>

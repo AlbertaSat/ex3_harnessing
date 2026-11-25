@@ -39,7 +39,7 @@ cables:
     wirecount: 4
     color_code: DIN
     show_wirecount: false
-    length: 100000 mm
+    length: 155 mm
 
 connections:
   - 
