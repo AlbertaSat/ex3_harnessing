@@ -1,0 +1,24 @@
+connectors:
+  ADCS J215:
+    type: Molex FFC 0.50 mm
+    pincount: 16
+    pinlabels: [HKR PWR, HKR PWR, HKR GND A, HKR GND A, HKR GND B, HKR GND B, HKR STATE, VCC MAG, I2C MAG SCL, I2C MAG SDA, GND, I2C SS SDA, I2C SS SCL, NC, AVCC SS, DVCC SS]
+  
+  ADCS MAGNETOMETER:
+    type: Molex FFC 0.50 mm
+    pincount: 16
+    pinlabels: [HKR PWR, HKR PWR, HKR GND A, HKR GND A, HKR GND B, HKR GND B, HKR STATE, VCC MAG, I2C MAG SCL, I2C MAG SDA, GND, I2C SS SDA, I2C SS SCL, NC, AVCC SS, DVCC SS]
+  
+cables:
+  Molex Premo-Flex FFC 15020:
+    wirecount: 16
+    color_code: DIN
+    show_wirecount: false
+    length: 280 mm
+    notes: This cable must be purchased. Round length up to closest available.
+
+connections:
+  - 
+    - ADCS J215: [1-16]
+    - Molex Premo-Flex FFC 15020: [1-16]
+    - ADCS MAGNETOMETER: [1-16]

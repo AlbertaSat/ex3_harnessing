@@ -1,0 +1,23 @@
+connectors:
+  Patch Antenna:
+    type: SMA Straight Coax
+    # style: simple
+    pincount: 1
+
+  ASB J100:
+    type: MMCXV Right-Angle Coax
+    pincount: 1
+
+cables:
+  Coax Cable:
+    type: RG-316
+    wirecount: 1
+    color_code: DIN
+    show_wirecount: false
+    length: 90 mm
+
+connections:
+  - 
+    - Patch Antenna: [1]
+    - Coax Cable: [1]
+    - ASB J100: [1]

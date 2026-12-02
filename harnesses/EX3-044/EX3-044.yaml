@@ -1,0 +1,24 @@
+connectors:
+  ES UHF Antenna:
+    type: MCX Straight Coax
+    # style: simple
+    pincount: 1
+
+  ASB J102:
+    type: MMCXV Right-Angle Coax
+    # style: simple
+    pincount: 1
+
+cables:
+  Coax Cable:
+    type: RG-316
+    wirecount: 1
+    color_code: DIN
+    show_wirecount: false
+    length: 325 mm
+
+connections:
+  - 
+    - ES UHF Antenna: [1]
+    - Coax Cable: [1]
+    - ASB J102: [1]

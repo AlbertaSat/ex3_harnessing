@@ -1,0 +1,50 @@
+connectors:
+  template1: &picolock_8 
+    type: Molex Pico-Lock
+    pins: [1, 2, 3, 4, 5, 6, 7, 8]
+
+  template2: &picolock_8_rev
+    type: Molex Pico-Lock
+    pins: [8, 7, 6, 5, 4, 3, 2, 1]
+
+  imgtemplates:
+    image: &picolock_down_8_l
+      src: ../../connector_img/picolock/picolock-down-8-l.png
+      height: 100
+    image: &picolock_down_8_r
+      src: ../../connector_img/picolock/picolock-down-8-r.png
+      height: 100
+    image: &picolock_up_8_l
+      src: ../../connector_img/picolock/picolock-up-8-l.png
+      height: 100
+    image: &picolock_up_8_r
+      src: ../../connector_img/picolock/picolock-up-8-r.png
+      height: 100
+    image: &bend
+      src: ../../connector_img/bends/8pin_bend_lengths.png
+      height: 200  
+
+  EPS PDM B1:
+    <<: *picolock_8
+    pinlabels: [PGND, PGND, PGND, PGND, +V, +V, +V, +V]
+    image: 
+      <<: *picolock_down_8_l
+  
+  EPS BATTERY BOARD J5:
+    <<: *picolock_8
+    pinlabels: [PGND, PGND, PGND, PGND, +V, +V, +V, +V]
+    image: 
+      <<: *picolock_up_8_r
+
+cables:
+  Ribbon Cable:
+    wirecount: 8
+    color_code: DIN
+    show_wirecount: false
+    length: 32 mm
+
+connections:
+  - 
+    - EPS PDM B1: [1-8]
+    - Ribbon Cable: [1-8]
+    - EPS BATTERY BOARD J5: [1-8]
