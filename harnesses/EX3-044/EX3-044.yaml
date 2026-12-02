@@ -5,12 +5,13 @@ connectors:
     pincount: 1
 
   ASB J102:
-    type: MMCX Right-Angle Coax
+    type: MMCXV Right-Angle Coax
     # style: simple
     pincount: 1
 
 cables:
   Coax Cable:
+    type: RG-316
     wirecount: 1
     color_code: DIN
     show_wirecount: false

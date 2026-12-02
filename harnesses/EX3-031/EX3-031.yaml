@@ -3,12 +3,13 @@ connectors:
     type: SMA Right-Angle Coax
     pincount: 1
 
-  ASB J101:
-    type: MMCX Right-Angle Coax
+  ASB J103:
+    type: MMCXV Right-Angle Coax
     pincount: 1
 
 cables:
   Coax Cable:
+    type: RG-316
     wirecount: 1
     color_code: DIN
     show_wirecount: false
@@ -18,4 +19,4 @@ connections:
   - 
     - UTRX-A RF Connector: [1]
     - Coax Cable: [1]
-    - ASB J101: [1]
+    - ASB J103: [1]
