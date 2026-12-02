@@ -51,7 +51,7 @@ connectors:
     notes: See double-headed harness instructions.
 
 cables:
-  Ribbon Cable:
+  Fused Ribbon Cable:
     wirecount: 8
     color_code: DIN
     show_wirecount: false
@@ -62,19 +62,15 @@ cables:
 connections:
   - 
     - PORT HYP P803: [1-4]
-    - Ribbon Cable: [7, 5, 3, 1]
-    - EPS SP4: [1-4]
+    - Fused Ribbon Cable: [5, 7, 1, 3]
+    - EPS SP4: [2, 1, 4, 3]
   -
     - SBOARD HYP P803: [4-1]
-    - Ribbon Cable: [2, 4, 6, 8]
+    - Fused Ribbon Cable: [2, 4, 6, 8]
     - EPS SP3: [1-4]
 
 
-# tweak:
-#   override:
-#     # graph:
-#     #   ranksep: "0.5"  # Reduce the horizontal spacing (default 2)
-#     Ribbon Cable:
-#       shape: none  # Hide the surrounding frame
-#       fontsize: "12"  # Reduce the space needed for text
-#       fontcolor: white  # Same as background to hide the text
+tweak:
+  override:
+    graph:
+        ranksep: "3"  # Reduce the horizontal spacing (default 2)

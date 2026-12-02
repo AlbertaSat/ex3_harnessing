@@ -1,0 +1,47 @@
+connectors:
+  template1: &picolock_7
+    type: Molex Pico-Lock
+    pins: [1, 2, 3, 4, 5, 6, 7]
+
+  template2: &picolock_7_rev
+    type: Molex Pico-Lock
+    pins: [7, 6, 5, 4, 3, 2, 1]
+
+  imgtemplates:
+    image: &picolock_down_7_l
+      src: ../../connector_img/picolock/picolock-down-7-l.png
+      height: 100
+    image: &picolock_down_7_r
+      src: ../../connector_img/picolock/picolock-down-7-r.png
+      height: 100
+    image: &picolock_up_7_l
+      src: ../../connector_img/picolock/picolock-up-7-l.png
+      height: 100
+    image: &picolock_up_7_r
+      src: ../../connector_img/picolock/picolock-up-7-r.png
+      height: 100
+
+  ZENITH HYP P801:
+    <<: *picolock_7
+    pinlabels: [VKnife, VKnifeReturn, IR_SENS_OUT, GND, 3V3, SCL, SDA]
+    image:
+      <<: *picolock_down_7_l
+
+  DAEDALUS P503:
+    <<: *picolock_7
+    pinlabels: [STACK_VKnife, DFGMKnifeReturn, IR_SENS_OUT_DFGM, GND, 3V3_PANELS, SP_I2C_SDA_EXT, SP_I2C_SCL_EXT]
+    image:
+      <<: *picolock_up_7_r
+
+cables:
+  Ribbon Cable:
+    wirecount: 7
+    color_code: DIN
+    show_wirecount: false
+    length: 195 mm
+
+connections:
+  - 
+    - ZENITH HYP P801: [1-7]
+    - Ribbon Cable: [1-7]
+    - DAEDALUS P503: [1, 2, 3, 4, 5, 7 ,6]

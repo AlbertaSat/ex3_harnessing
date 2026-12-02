@@ -31,14 +31,13 @@ connectors:
     pinlabels: [3V3, GND, SCL, SDA]
     image: 
       <<: *picolock_up_4_r
-    notes: CONFIRM FEMALE ORIENTATION ON HM.
 
 cables:
   Ribbon Cable:
     wirecount: 4
     color_code: DIN
     show_wirecount: false
-    length: 100000 mm
+    length: 390 mm
 
 connections:
   - 

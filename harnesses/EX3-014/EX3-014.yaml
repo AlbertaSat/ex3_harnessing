@@ -1,0 +1,55 @@
+connectors:
+  template1: &picolock_6
+    type: Molex Pico-Lock
+    pins: [1, 2, 3, 4, 5, 6]
+
+  template2: &picolock_6_rev
+    type: Molex Pico-Lock
+    pins: [6, 5, 4, 3, 2, 1]
+
+  imgtemplates:
+    image: &picolock_down_6_l
+      src: ../../connector_img/picolock/picolock-down-6-l.png
+      height: 100
+    image: &picolock_down_6_r
+      src: ../../connector_img/picolock/picolock-down-6-r.png
+      height: 100
+    image: &picolock_up_6_l
+      src: ../../connector_img/picolock/picolock-up-6-l.png
+      height: 100
+    image: &picolock_up_6_r
+      src: ../../connector_img/picolock/picolock-up-6-r.png
+      height: 100
+    image: &bend
+      src: ../../connector_img/bends/6pin_bend_lengths_up.png
+      height: 200
+
+  DAEDALUS P500:
+    <<: *picolock_6
+    image: *picolock_down_6_l
+    pinlabels: [UART RX, UART TX, I2C SCL, I2C SDA, 3V3, GND]
+
+  HERACLES P205:
+    <<: *picolock_6
+    image: *bend
+    pinlabels: [UART RX, UART TX, I2C SCL, I2C SDA, 3V3, GND]
+    notes: |
+      Separate ribbon cable wires at split; 90° rainbow bend.
+      Length from split on Pin 1 Side: XX mm
+      Length from split on Pin 6 Side: 21 mm
+
+cables:
+  Ribbon Cable:
+    wirecount: 6
+    color_code: DIN
+    show_wirecount: false
+    # length: 1000 mm
+    notes: | 
+      Fused Cable Length: XX mm
+      Total Length Needed: 162 mm
+
+connections:
+  - 
+    - DAEDALUS P500: [1-6]
+    - Ribbon Cable: [1-6]
+    - HERACLES P205: [1-6]
