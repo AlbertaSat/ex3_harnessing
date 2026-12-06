@@ -33,9 +33,6 @@ connectors:
     image: 
       <<: *picolock_up_4_r
 
-  W:
-    style: simple
-
 cables:
   Fused Cable:
     wirecount: 4
@@ -43,21 +40,8 @@ cables:
     show_wirecount: false
     length: 145 mm
 
-  # Separated Cable:
-    # wirecount: 4
-    # color_code: DIN
-    # show_wirecount: false
-    # notes: |
-      # "Length on ___ side: XX mm"
-      # "Length on ___ side: XX mm"
-
 connections:
   - 
-#     - ZENITH HYP P403: [1-4]
-#     - Fused Cable: [1, 2, 3, 4]
-#     - [W.1, W.2, W.3, W.4]
-#     - Separated Cable: [1, 2, 3, 4]
-#     - EPS SP7: [1-4]
     - ZENITH HYP P403: [4-1]
     - Fused Cable: [1-4]
     - EPS SP7: [1-4]
