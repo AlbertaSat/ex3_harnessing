@@ -67,20 +67,20 @@ cables:
     wirecount: 4
     color_code: DIN
     show_wirecount: false
-    length: 85 mm
-    notes: "Total length needed: 215 mm"
+    length: 95 mm
+    notes: "Total length needed: 290 mm"
   
   Port Branch:
     wirecount: 2
     colors: [GN, YE]
     show_wirecount: false
-    length: 65 mm
+    length: 90 mm
 
   Starboard Branch:
     wirecount: 2
     color_code: DIN
     show_wirecount: false
-    length: 130 mm
+    length: 195 mm
 
 connections:
   - 

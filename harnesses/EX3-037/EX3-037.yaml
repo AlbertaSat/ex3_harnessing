@@ -26,21 +26,19 @@ connectors:
     pinlabels: [PV+, PV+, PV-, PV-]
     image: 
       <<: *picolock_down_4_l
-    notes: CONFIRM ORIENTATION ON HM IS CORRECT.
   
   EPS SP6: 
     <<: *picolock_4
     pinlabels: [V+, V+, PGND, PGND]
     image: 
       <<: *picolock_up_4_r
-    notes: CONFIRM ORIENTATION ON HM
   
 cables:
   Ribbon Cable:
     wirecount: 4
     color_code: DIN
     show_wirecount: false
-    length: 175 mm
+    length: 205 mm
 
 connections:
   - 

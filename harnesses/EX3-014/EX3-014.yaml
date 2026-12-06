@@ -25,28 +25,25 @@ connectors:
       height: 200
 
   DAEDALUS P500:
-    <<: *picolock_6
-    image: *picolock_down_6_l
-    pinlabels: [UART RX, UART TX, I2C SCL, I2C SDA, 3V3, GND]
+    <<: *picolock_6_rev
+    image: *picolock_up_6_l
+    pinlabels: [GND, 3V3, I2C SDA, I2C SCL, UART TX, UART RX]
 
   HERACLES P205:
     <<: *picolock_6
-    image: *bend
+    image: *picolock_up_6_r
     pinlabels: [UART RX, UART TX, I2C SCL, I2C SDA, 3V3, GND]
-    notes: |
-      Separate ribbon cable wires at split; 90° rainbow bend.
-      Length from split on Pin 1 Side: XX mm
-      Length from split on Pin 6 Side: 21 mm
+#    notes: |
+#      Separate ribbon cable wires at split; 90° rainbow bend.
+#      Length from split on Pin 1 Side: XX mm
+#      Length from split on Pin 6 Side: 21 mm
 
 cables:
   Ribbon Cable:
     wirecount: 6
     color_code: DIN
     show_wirecount: false
-    # length: 1000 mm
-    notes: | 
-      Fused Cable Length: XX mm
-      Total Length Needed: 162 mm
+    length: 200 mm
 
 connections:
   - 

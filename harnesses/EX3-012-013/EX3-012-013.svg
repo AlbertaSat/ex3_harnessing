@@ -44,7 +44,7 @@
 <polygon fill="none" stroke="black" points="289.75,-348.62 289.75,-372.38 540.25,-372.38 540.25,-348.62 289.75,-348.62"/>
 <text xml:space="preserve" text-anchor="start" x="376.75" y="-355.62" font-family="arial" font-size="14.00">Fused Cable</text>
 <polygon fill="none" stroke="black" points="289.75,-324.88 289.75,-348.62 540.25,-348.62 540.25,-324.88 289.75,-324.88"/>
-<text xml:space="preserve" text-anchor="start" x="388" y="-331.88" font-family="arial" font-size="14.00">85.0 mm</text>
+<text xml:space="preserve" text-anchor="start" x="388" y="-331.88" font-family="arial" font-size="14.00">95.0 mm</text>
 <text xml:space="preserve" text-anchor="start" x="375" y="-310.12" font-family="arial" font-size="14.00"> </text>
 <text xml:space="preserve" text-anchor="start" x="291.75" y="-290.38" font-family="arial" font-size="14.00">DAEDALUS P801:1:ISS_KS</text>
 <text xml:space="preserve" text-anchor="start" x="466" y="-290.38" font-family="arial" font-size="14.00"> &#160;&#160;&#160;&#160;1:WH &#160;&#160;&#160;</text>
@@ -68,7 +68,7 @@
 <polygon fill="#000000" stroke="none" points="289.75,-202.12 289.75,-204.12 540.25,-204.12 540.25,-202.12 289.75,-202.12"/>
 <text xml:space="preserve" text-anchor="start" x="375" y="-187.38" font-family="arial" font-size="14.00"> </text>
 <polygon fill="none" stroke="black" points="289.75,-158.62 289.75,-182.38 540.25,-182.38 540.25,-158.62 289.75,-158.62"/>
-<text xml:space="preserve" text-anchor="start" x="327.25" y="-165.62" font-family="arial" font-size="14.00">Total length needed: 215 mm</text>
+<text xml:space="preserve" text-anchor="start" x="327.25" y="-165.62" font-family="arial" font-size="14.00">Total length needed: 290 mm</text>
 </g>
 <!-- DAEDALUS P801&#45;&#45;Fused Cable -->
 <g id="edge1" class="edge">
@@ -110,7 +110,7 @@
 <polygon fill="none" stroke="black" points="828.97,-420 828.97,-443.75 1131.22,-443.75 1131.22,-420 828.97,-420"/>
 <text xml:space="preserve" text-anchor="start" x="927.22" y="-427" font-family="arial" font-size="14.00">Starboard Branch</text>
 <polygon fill="none" stroke="black" points="828.97,-396.25 828.97,-420 1131.22,-420 1131.22,-396.25 828.97,-396.25"/>
-<text xml:space="preserve" text-anchor="start" x="949.35" y="-403.25" font-family="arial" font-size="14.00">130.0 mm</text>
+<text xml:space="preserve" text-anchor="start" x="949.35" y="-403.25" font-family="arial" font-size="14.00">195.0 mm</text>
 <text xml:space="preserve" text-anchor="start" x="830.97" y="-381.5" font-family="arial" font-size="14.00"> </text>
 <text xml:space="preserve" text-anchor="start" x="838.72" y="-361.75" font-family="arial" font-size="14.00"> &#160;&#160;&#160;&#160;1:WH &#160;&#160;&#160;</text>
 <text xml:space="preserve" text-anchor="start" x="910.97" y="-361.75" font-family="arial" font-size="14.00">SBOARD SWITCH P100_1:1:PIN_1</text>
@@ -176,7 +176,7 @@
 <polygon fill="none" stroke="black" points="847.35,-242 847.35,-265.75 1112.85,-265.75 1112.85,-242 847.35,-242"/>
 <text xml:space="preserve" text-anchor="start" x="944.47" y="-249" font-family="arial" font-size="14.00">Port Branch</text>
 <polygon fill="none" stroke="black" points="847.35,-218.25 847.35,-242 1112.85,-242 1112.85,-218.25 847.35,-218.25"/>
-<text xml:space="preserve" text-anchor="start" x="953.1" y="-225.25" font-family="arial" font-size="14.00">65.0 mm</text>
+<text xml:space="preserve" text-anchor="start" x="953.1" y="-225.25" font-family="arial" font-size="14.00">90.0 mm</text>
 <text xml:space="preserve" text-anchor="start" x="849.35" y="-203.5" font-family="arial" font-size="14.00"> </text>
 <text xml:space="preserve" text-anchor="start" x="857.1" y="-183.75" font-family="arial" font-size="14.00"> &#160;&#160;&#160;&#160;1:GN &#160;&#160;&#160;</text>
 <text xml:space="preserve" text-anchor="start" x="927.1" y="-183.75" font-family="arial" font-size="14.00">PORT SWITCH P100:1:PIN_1</text>

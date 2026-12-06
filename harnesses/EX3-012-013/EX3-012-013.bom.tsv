@@ -1,6 +1,6 @@
 Id	Description	Qty	Unit	Designators
-1	Cable, 2 wires	195	mm	Port Branch, Starboard Branch
-2	Cable, 4 wires	85	mm	Fused Cable
+1	Cable, 2 wires	285	mm	Port Branch, Starboard Branch
+2	Cable, 4 wires	95	mm	Fused Cable
 3	Connector	4		
 4	Connector, Molex Pico-Lock, 2 pins	2		PORT SWITCH P100, SBOARD SWITCH P100_1
 5	Connector, Molex Pico-Lock, 4 pins	1		DAEDALUS P801

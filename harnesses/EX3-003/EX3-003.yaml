@@ -22,10 +22,10 @@ connectors:
       height: 100
 
   ZENITH HYP P403:
-    <<: *picolock_4
-    pinlabels: [PV-, PV-, PV+, PV+]
+    <<: *picolock_4_rev
+    pinlabels: [PV+, PV+, PV-, PV-]
     image: 
-      <<: *picolock_down_4_l
+      <<: *picolock_up_4_l
 
   EPS SP7:
     <<: *picolock_4
@@ -41,7 +41,7 @@ cables:
     wirecount: 4
     color_code: DIN
     show_wirecount: false
-    length: 10000 mm
+    length: 145 mm
 
   # Separated Cable:
     # wirecount: 4
@@ -58,6 +58,6 @@ connections:
 #     - [W.1, W.2, W.3, W.4]
 #     - Separated Cable: [1, 2, 3, 4]
 #     - EPS SP7: [1-4]
-    - ZENITH HYP P403: [1-4]
-    - Fused Cable: [3, 4, 1, 2]
-    - EPS SP7: [3, 4, 1, 2]
+    - ZENITH HYP P403: [4-1]
+    - Fused Cable: [1-4]
+    - EPS SP7: [1-4]

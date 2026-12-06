@@ -35,6 +35,11 @@ connectors:
     pinlabels: [STACK_VKnife, PortKnifeReturn, IR_SENS_OUT_Port, SwitchDeployable_P, GND, 3V3_PANELS, SP_I2C_SDA_EXT, SP_I2C_SCL_EXT]
     image: 
       <<: *picolock_up_8_r
+    notes: |
+      Altium incorrectly shows SCL on 
+      pin 7 and SDA on pin 8.
+      Above shows true pinout.
+
 
 cables:
   Ribbon Cable:

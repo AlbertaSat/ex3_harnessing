@@ -1,0 +1,71 @@
+connectors:
+  template1: &picolock_4
+    type: Molex Pico-Lock
+    pins: [1, 2, 3, 4]
+
+  template2: &picolock_4_rev
+    type: Molex Pico-Lock
+    pins: [4, 3, 2, 1]
+
+  imgtemplates:
+    image: &picolock_down_4_l
+      src: ../../connector_img/picolock/picolock-down-4-l.png
+      height: 100
+    image: &picolock_down_4_r
+      src: ../../connector_img/picolock/picolock-down-4-r.png
+      height: 100
+    image: &picolock_up_4_l
+      src: ../../connector_img/picolock/picolock-up-4-l.png
+      height: 100
+    image: &picolock_up_4_r
+      src: ../../connector_img/picolock/picolock-up-4-r.png
+      height: 100
+  
+  EPS BAT J1:
+    <<: *picolock_4_rev
+    pinlabels: [GND, SDA, SCL, 3V3]
+    image: 
+      <<: *picolock_up_4_l
+
+  EPS PDM B2:
+    <<: *picolock_4_rev
+    pinlabels: [GND, SDA, SCL, 3V3]
+    image: 
+      <<: *picolock_down_4_r
+
+cables:
+  Wire: &Wire
+    type: Ribbon Cable Wire
+    wirecount: 1
+    color_code: DIN
+    show_wirecount: false
+    show_name: false
+
+  Wire 1:
+    <<: *Wire
+    length: 33 mm
+    colors: [BK]
+
+  Wire 2:
+    <<: *Wire
+    length: 36 mm
+    colors: [YE]
+
+  Wire 3:
+    <<: *Wire
+    length: 39 mm
+    colors: [GN]
+
+  Wire 4:
+    <<: *Wire
+    length: 42 mm
+    colors: [RD]
+    notes: |
+      Follow exact specified lengths for each wire to
+      achieve desired harness geometry.
+
+connections:
+  - 
+    - EPS BAT J1: [4-1]
+    - [Wire 1, Wire 2, Wire 3, Wire 4]
+    - EPS PDM B2: [4-1]

@@ -22,27 +22,26 @@ connectors:
       height: 100
 
   EPS RBF:
-    <<: *picolock_4_rev
-    pinlabels: [GND, GND, RBF, RBF]
+    <<: *picolock_4
+    pinlabels: [RBF, RBF, GND, GND]
     image:
-      <<: *picolock_up_4_l
+      <<: *picolock_down_4_l
 
   HERACLES P201:
     <<: *picolock_4
     pinlabels: [RBF, RBF, GND, GND]
     image:
       <<: *picolock_up_4_r
-    notes: CONFIRM POLARITY DOES NOT MATTER. IF IT DOES, REVERSE PIN LABELS.
 
 cables:
   Ribbon Cable:
     wirecount: 4
     color_code: DIN
     show_wirecount: false
-    length: 155 mm
+    length: 200 mm
 
 connections:
   - 
-    - EPS RBF: [4-1]
-    - Ribbon Cable: [1, 2, 3, 4]
+    - EPS RBF: [1-4]
+    - Ribbon Cable: [1-4]
     - HERACLES P201: [1-4]

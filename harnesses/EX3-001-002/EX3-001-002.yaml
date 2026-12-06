@@ -23,30 +23,30 @@ connectors:
 
 
   PORT HYP P804:
-    <<: *picolock_4
-    pinlabels: [VPortD+, VPortD+, VPortD-, VPortD-]
-    image: 
-      <<: *picolock_down_4_l
-    notes: 'Branch Length: XX mm'
-  SBOARD HYP P804:
     <<: *picolock_4_rev
-    pinlabels: [VStarD-, VStarD-, VStarD+, VStarD+]
+    pinlabels: [PV-, PV-, PV+, PV+]
     image: 
       <<: *picolock_up_4_l
-    notes: 'Branch Length: XX mm'
+    notes: 'Branch Length: 85 mm'
+  SBOARD HYP P804:
+    <<: *picolock_4
+    pinlabels: [VStarD+, VStarD+, VStarD-, VStarD-]
+    image: 
+      <<: *picolock_down_4_l
+    notes: 'Branch Length: 45 mm'
 
 
   EPS SP1: 
-    <<: *picolock_4_rev
-    pinlabels: [PGND, PGND, V+, V+]
-    image: 
-      <<: *picolock_down_4_r
-    notes: See double-headed harness instructions.
-  EPS SP2: 
     <<: *picolock_4
     pinlabels: [V+, V+, PGND, PGND]
     image: 
       <<: *picolock_up_4_r
+    notes: See double-headed harness instructions.
+  EPS SP2: 
+    <<: *picolock_4_rev
+    pinlabels: [PGND, PGND, V+, V+]
+    image: 
+      <<: *picolock_down_4_r
       height: 100
     notes: See double-headed harness instructions.
 
@@ -55,20 +55,29 @@ cables:
     wirecount: 8
     color_code: DIN
     show_wirecount: false
-    length: 100000 mm
-    notes: 'Total Length Needed: XX mm'
+    notes: | 
+      Fused Cable Length: 105 mm
+      Total Length Needed: 190 mm
 
 
 connections:
-  - 
-    - PORT HYP P804: [1-4]
-    - Fused Ribbon Cable: [5, 7, 1, 3]
-    - EPS SP1: [2, 1, 4, 3]
+#   - 
+#     - PORT HYP P804: [1-4]
+#     - Fused Ribbon Cable: [5, 7, 1, 3]
+#     - EPS SP1: [2, 1, 4, 3]
+#   -
+#     - SBOARD HYP P804: [4-1]
+#     - Fused Ribbon Cable: [2, 4, 6, 8]
+#     - EPS SP2: [1-4]
   -
-    - SBOARD HYP P804: [4-1]
-    - Fused Ribbon Cable: [2, 4, 6, 8]
-    - EPS SP2: [1-4]
-
+    - SBOARD HYP P804: [1-4]
+    - Fused Ribbon Cable: [6, 8, 2, 4]
+    - EPS SP2: [2, 1, 4, 3]
+    
+  -
+    - PORT HYP P804: [4, 3, 2, 1]
+    - Fused Ribbon Cable: [5, 7, 1, 3]
+    - EPS SP1: [3, 4, 1, 2]
 
 tweak:
   override:

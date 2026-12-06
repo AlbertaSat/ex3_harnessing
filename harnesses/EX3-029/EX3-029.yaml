@@ -37,15 +37,16 @@ connectors:
       <<: *bend
     notes: |
       Split from fused section, curve ribbon cable 90°
-      Length from split on Pin 1 Side: XX mm
-      Length from split on Pin 6 Side: (XX) mm
+      Length from split on Pin 1 Side: 32 mm
+      Length from split on Pin 6 Side: 15 mm
 
 cables:
   Ribbon Cable:
     wirecount: 8
     color_code: DIN
     show_wirecount: false
-    length: 100000 mm
+    length: 175 mm
+    notes: "total length needed: 217 mm"
 
 connections:
   - 
