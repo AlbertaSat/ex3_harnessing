@@ -41,7 +41,7 @@ cables:
     wirecount: 8
     color_code: DIN
     show_wirecount: false
-    length: 32 mm
+    length: 27 mm
 
 connections:
   - 
