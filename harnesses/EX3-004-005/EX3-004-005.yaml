@@ -26,7 +26,7 @@ connectors:
     pinlabels: [PV+, PV+, PV-, PV-]
     image: 
       <<: *picolock_down_4_l
-    notes: 'Branch Length: 45 mm'
+    notes: 'Branch Length: 35 mm'
 
   PORT HYP P803:
     <<: *picolock_4_rev

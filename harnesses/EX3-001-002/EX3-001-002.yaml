@@ -33,7 +33,7 @@ connectors:
     pinlabels: [VStarD+, VStarD+, VStarD-, VStarD-]
     image: 
       <<: *picolock_down_4_l
-    notes: 'Branch Length: 45 mm'
+    notes: 'Branch Length: 35 mm'
 
 
   EPS SP1: 
