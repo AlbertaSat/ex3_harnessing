@@ -43,7 +43,6 @@ cables:
     color_code: DIN
     show_wirecount: false
     length: 235 mm
-    notes: Only use with Zenith Hyperion V6.10+
 
 connections:
   - 
