@@ -1,0 +1,26 @@
+connectors:
+  ES UHF Antenna:
+    type: MCX Straight Coax
+    manufacturer: Samtec
+    mpn: MCX-P-C-H-ST-CA1
+    pincount: 1
+
+  ASB J102:
+    type: MMCXV Right-Angle Coax
+    manufacturer: Samtec
+    mpn: MMCXV-P-C-HF-RA-CA1
+    pincount: 1
+
+cables:
+  Coax Cable:
+    type: RG-316
+    wirecount: 1
+    color_code: DIN
+    show_wirecount: false
+    length: 325 mm
+
+connections:
+  - 
+    - ES UHF Antenna: [1]
+    - Coax Cable: [1]
+    - ASB J102: [1]

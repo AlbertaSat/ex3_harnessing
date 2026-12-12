@@ -1,0 +1,98 @@
+connectors:
+  template1: &picolock_4
+    type: Molex Pico-Lock
+    pins: [1, 2, 3, 4]
+
+  template2: &picolock_4_rev
+    type: Molex Pico-Lock
+    pins: [4, 3, 2, 1]
+
+  template3: &picolock_2
+    type: Molex Pico-Lock
+    pins: [1, 2]
+
+  template4: &picolock_2_rev
+    type: Molex Pico-Lock
+    pins: [2, 1]
+
+  imgtemplates:
+    image: &picolock_down_4_l
+      src: ../../connector_img/picolock/picolock-down-4-l.png
+      height: 100
+    image: &picolock_down_4_r
+      src: ../../connector_img/picolock/picolock-down-4-r.png
+      height: 100
+    image: &picolock_up_4_l
+      src: ../../connector_img/picolock/picolock-up-4-l.png
+      height: 100
+    image: &picolock_up_4_r
+      src: ../../connector_img/picolock/picolock-up-4-r.png
+      height: 100
+    image: &picolock_down_2_l
+      src: ../../connector_img/picolock/picolock-down-2-l.png
+      height: 100
+    image: &picolock_down_2_r
+      src: ../../connector_img/picolock/picolock-down-2-r.png
+      height: 100
+    image: &picolock_up_2_l
+      src: ../../connector_img/picolock/picolock-up-2-l.png
+      height: 100
+    image: &picolock_up_2_r
+      src: ../../connector_img/picolock/picolock-up-2-r.png
+      height: 100
+    
+  DAEDALUS P801:
+    <<: *picolock_4
+    pinlabels: [ISS_KS, GND, ISS_KS, GND]
+    image:
+      <<: *picolock_down_4_l
+
+  PORT SWITCH P100:
+    <<: *picolock_2
+    pinlabels: [PIN_1, PIN_2]
+    image:
+      <<: *picolock_up_2_r
+
+  SBOARD SWITCH P100_1:
+    <<: *picolock_2
+    pinlabels: [PIN_1, PIN_2]
+    image:
+      <<: *picolock_up_2_r
+
+  W:
+    style: simple
+
+cables:
+  Fused Cable:
+    wirecount: 4
+    color_code: DIN
+    show_wirecount: false
+    length: 95 mm
+    notes: "Total length needed: 290 mm"
+  
+  Port Branch:
+    wirecount: 2
+    colors: [GN, YE]
+    show_wirecount: false
+    length: 90 mm
+
+  Starboard Branch:
+    wirecount: 2
+    color_code: DIN
+    show_wirecount: false
+    length: 195 mm
+
+connections:
+  - 
+    - DAEDALUS P801: [1-2]
+    - Fused Cable: [1, 2]
+    - [W.P1, W.P2]
+    - Starboard Branch: [1, 2]
+    - SBOARD SWITCH P100_1: [1-2]
+
+  - 
+    - DAEDALUS P801: [3, 4]
+    - Fused Cable: [3, 4]
+    - [W.S1, W.S2]
+    - Port Branch: [1, 2]
+    - PORT SWITCH P100: [1-2]
