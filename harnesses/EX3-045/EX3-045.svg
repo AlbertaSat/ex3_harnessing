@@ -29,10 +29,10 @@
 <polygon fill="#ffffff" stroke="black" points="599,-112.75 348.5,-112.75 348.5,0 599,0 599,-112.75"/>
 <polygon fill="none" stroke="black" points="348.5,-89 348.5,-112.75 599,-112.75 599,-89 348.5,-89"/>
 <text xml:space="preserve" text-anchor="start" x="438.5" y="-96" font-family="arial" font-size="14.00">Coax Cable</text>
-<polygon fill="none" stroke="black" points="348.5,-65.25 348.5,-89 470.75,-89 470.75,-65.25 348.5,-65.25"/>
-<text xml:space="preserve" text-anchor="start" x="385.62" y="-72.25" font-family="arial" font-size="14.00">RG&#45;316</text>
-<polygon fill="none" stroke="black" points="470.75,-65.25 470.75,-89 599,-89 599,-65.25 470.75,-65.25"/>
-<text xml:space="preserve" text-anchor="start" x="507.88" y="-72.25" font-family="arial" font-size="14.00">90.0 mm</text>
+<polygon fill="none" stroke="black" points="348.5,-65.25 348.5,-89 467,-89 467,-65.25 348.5,-65.25"/>
+<text xml:space="preserve" text-anchor="start" x="383.75" y="-72.25" font-family="arial" font-size="14.00">RG&#45;316</text>
+<polygon fill="none" stroke="black" points="467,-65.25 467,-89 599,-89 599,-65.25 467,-65.25"/>
+<text xml:space="preserve" text-anchor="start" x="502.25" y="-72.25" font-family="arial" font-size="14.00">104.0 mm</text>
 <text xml:space="preserve" text-anchor="start" x="398.12" y="-50.5" font-family="arial" font-size="14.00"> </text>
 <text xml:space="preserve" text-anchor="start" x="350.5" y="-30.75" font-family="arial" font-size="14.00">Patch Antenna:1</text>
 <text xml:space="preserve" text-anchor="start" x="453.5" y="-30.75" font-family="arial" font-size="14.00"> &#160;&#160;&#160;&#160;1:WH &#160;&#160;&#160;</text>

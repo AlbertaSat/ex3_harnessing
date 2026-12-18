@@ -17,7 +17,7 @@ cables:
     wirecount: 1
     color_code: DIN
     show_wirecount: false
-    length: 90 mm
+    length: 104 mm
 
 connections:
   - 
