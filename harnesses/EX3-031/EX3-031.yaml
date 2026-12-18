@@ -1,0 +1,26 @@
+connectors:
+  UTRX-A RF Connector:
+    type: SMA Right-Angle Coax
+    manufacturer: Molex
+    mpn: 0733910230
+    pincount: 1
+
+  ASB J103:
+    type: MMCXV Right-Angle Coax
+    manufacturer: Samtec
+    mpn: MMCXV-P-C-HF-RA-CA1
+    pincount: 1
+
+cables:
+  Coax Cable:
+    type: RG-316
+    wirecount: 1
+    color_code: DIN
+    show_wirecount: false
+    length: 139 mm
+
+connections:
+  - 
+    - UTRX-A RF Connector: [1]
+    - Coax Cable: [1]
+    - ASB J103: [1]

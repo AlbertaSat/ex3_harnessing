@@ -1,0 +1,56 @@
+connectors:
+  template1: &picolock_8 
+    type: Molex Pico-Lock
+    pins: [1, 2, 3, 4, 5, 6, 7, 8]
+
+  template2: &picolock_8_rev
+    type: Molex Pico-Lock
+    pins: [8, 7, 6, 5, 4, 3, 2, 1]
+
+  imgtemplates:
+    image: &picolock_down_8_l
+      src: ../../connector_img/picolock/picolock-down-8-l.png
+      height: 100
+    image: &picolock_down_8_r
+      src: ../../connector_img/picolock/picolock-down-8-r.png
+      height: 100
+    image: &picolock_up_8_l
+      src: ../../connector_img/picolock/picolock-up-8-l.png
+      height: 100
+    image: &picolock_up_8_r
+      src: ../../connector_img/picolock/picolock-up-8-r.png
+      height: 100
+    image: &bend
+      src: ../../connector_img/bends/8pin_bend_lengths.png
+      height: 200 
+
+  PORT HYP P801:
+    <<: *picolock_8_rev
+    pinlabels: [VKnife, PortKnifeReturn, IR_SENS_OUT_Port, SwitchDeployable_P, GND, 3V3, SCL, SDA]
+    image: 
+      <<: *picolock_up_8_l
+
+  DAEDALUS P501:
+    <<: *picolock_8
+    pinlabels: [STACK_VKnife, PortKnifeReturn, IR_SENS_OUT_Port, SwitchDeployable_P, GND, 3V3_PANELS, SP_I2C_SDA_EXT, SP_I2C_SCL_EXT]
+    image: 
+      <<: *picolock_up_8_r
+    notes: |
+      Altium incorrectly shows SCL on 
+      pin 7 and SDA on pin 8.
+      Above shows true pinout.
+
+
+cables:
+  Ribbon Cable:
+    wirecount: 8
+    color_code: DIN
+    show_wirecount: false
+    length: 90 mm
+    notes: Fully separate all strands.
+
+connections:
+  - 
+    - PORT HYP P801: [8-1]
+    - Ribbon Cable: [1-8]
+    - DAEDALUS P501: [1, 2, 3, 4, 5, 6, 8, 7]
