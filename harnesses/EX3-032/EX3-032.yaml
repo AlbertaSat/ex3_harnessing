@@ -1,8 +1,8 @@
 connectors:
   HSTX-A RF Connector:
     type: SMA Right-Angle Coax
-    manufacturer: Molex
-    mpn: 0733910230
+    manufacturer: Adam Tech
+    mpn: RF2-153-T-02-50-G
     pincount: 1
 
   ASB J101:

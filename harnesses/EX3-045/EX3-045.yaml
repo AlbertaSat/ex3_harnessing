@@ -1,8 +1,8 @@
 connectors:
   Patch Antenna:
     type: SMA Straight Coax
-    manufacturer: Samtec
-    mpn: SMA-P-C-H-ST-CA1
+    manufacturer: Adam Tech
+    mpn: RF2-02B-T-02-50-G
     pincount: 1
 
   ASB J100:
